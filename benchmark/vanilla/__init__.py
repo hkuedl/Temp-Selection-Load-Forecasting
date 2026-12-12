@@ -1,0 +1,1 @@
+"""vanilla forecasting baseline."""

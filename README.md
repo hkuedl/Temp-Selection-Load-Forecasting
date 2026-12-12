@@ -1,4 +1,4 @@
-# Rethinking the Role of Temperature
+# Rethinking the Role of Temperature in Load Forecasting Through Interpretable Sample-Level Selection
 
 Research code for studying the role of temperature in load forecasting, with a focus on selecting when to use temperature forecasts and explaining that selection with interpretable rules.
 

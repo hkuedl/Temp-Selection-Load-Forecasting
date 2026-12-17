@@ -3,7 +3,7 @@
 For each sample, the framework chooses between two load forecasts, one with temperature inputs and one without. The code extracts if–then rules from the classifier to explain these choices.
 
 <p align="center">
-  <img src="./framework.webp" alt="Overview of sample-level temperature selection through gain-guided rule learning and complexity-aware rule extraction" width="80%">
+  <img src="./framework.png" alt="Framework" width="80%">
 </p>
 
 ## Setup
